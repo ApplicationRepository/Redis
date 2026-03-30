@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/src/main/java/com/api/config/RedisConfig.java;/Users/administrator/Desktop/work-space/IDEA/Redis/src/main/java/com/api/controller/RedisController.java;/Users/administrator/Desktop/work-space/IDEA/Redis/src/main/java/com/api/entity/User.java;/Users/administrator/Desktop/work-space/IDEA/Redis/src/main/java/com/api/service/impl/RedisServiceImpl.java;/Users/administrator/Desktop/work-space/IDEA/Redis/src/main/java/com/api/service/RedisService.java;/Users/administrator/Desktop/work-space/IDEA/Redis/src/main/java/com/api/Application.java;/Users/administrator/Desktop/work-space/IDEA/Redis/src/main/resources/static/index.html;/Users/administrator/Desktop/work-space/IDEA/Redis/src/test/java/com/api/ApplicationTests.java;/Users/administrator/Desktop/work-space/IDEA/Redis/target/classes/static/index.html;/Users/administrator/Desktop/work-space/IDEA/Redis/HELP.md" />
+  </component>
+</project>

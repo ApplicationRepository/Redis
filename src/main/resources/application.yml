@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: redis_key_prefix
+  redis:
+    host: 47.76.76.98
+    port: 6379
+    password: redis
+    database: 0
+    timeout: 30000
+
+
